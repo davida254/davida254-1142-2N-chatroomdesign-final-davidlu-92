@@ -1,0 +1,24 @@
+# 範例執行紀錄
+
+$ make
+
+gcc -Wall -Wextra -std=gnu11 multi_server.c -o server
+gcc -Wall -Wextra -std=gnu11 multi_client.c -o client
+
+$ ./server 8888
+多人管理聊天室 Server 已啟動，Port: 8888
+Server 可直接輸入公告，輸入 exit 關閉。
+
+$ ./client 127.0.0.1 8888 David
+已連線到聊天室 127.0.0.1:8888，名稱：David
+輸入 /help 查看指令，輸入 exit 離開。
+
+/weather
+[天氣查詢] Taipei 台北目前天氣
+溫度：28.3 °C
+風速：12.5 km/h
+
+/bus
+[公車到站查詢] Taipei 307
+站牌：捷運善導寺站
+預估到站：約 5 分鐘

@@ -1,0 +1,5 @@
+server
+client
+chat_history.txt
+snapshot_*.txt
+*.o
